@@ -131,5 +131,19 @@
 "gd.daegu": "Koreyaning eng kam baholangan shahri bo‘yicha sayohatchilar uchun qo‘llanma.",
 "gd.survival": "Koreyada joylashib olish va harakatlanish uchun kundalik zarur ma’lumotlar.",
 "gd.andong": "Xaxve qishlog‘i, konfutsiy akademiyalari va kundalik hayotni hanuz shakllantiradigan an’analar.",
-"guides.viewGuide": "Qo‘llanmani ko‘rish"
+"guides.viewGuide": "Qo‘llanmani ko‘rish",
+"g.yeosu": "Yosu: Koreyaning dengiz romantikasi shahri",
+"g.culture": "Madaniyat va til: Janubiy Koreyada hayot qurish",
+"g.housing": "Janubiy Koreyada xorijliklar uchun uy-joy",
+"g.admin": "Koreyadagi ma’muriy ishlar, manzillar va yetkazib berish bo‘yicha to‘liq qo‘llanma",
+"g.emergency": "Janubiy Koreyada favqulodda aloqa, ruhiy salomatlik va zarur yordam",
+"g.working": "Koreyada to‘g‘ri ishlash va to‘g‘ri ketish",
+"g.workerRights": "Xorijiy ishchilar huquqlari va Koreyadan ketishda moliyaviy qo‘llanma",
+"gd.yeosu": "365 ta orolli yorqin port shahri: yangi dengiz mahsulotlari va unutilmas qirg‘oq kechalari.",
+"gd.culture": "Koreya ish madaniyati, odob-axloqi va tili bo‘yicha tadqiqotga asoslangan qo‘llanma.",
+"gd.housing": "Jonse va volse, ijara ilovalari, shartnomalar va joylashishda xavfsizlik maslahatlari.",
+"gd.admin": "Qaysi idora nima bilan shug‘ullanadi, ko‘cha nomli manzillar va kundalik yetkazib berish xizmatlari.",
+"gd.emergency": "Favqulodda raqamlar, inqirozda nima deyish, ruhiy salomatlik yordami va ishonch telefonlari.",
+"gd.working": "Viza bo‘yicha ish qoidalari, shartnomalar, ishdan bo‘shash nafaqasi, pensiya qaytarish va frilans soliqlari (2026).",
+"gd.workerRights": "Koreyadan ketishdan oldin mehnat shartnomasi, ishdan bo‘shash nafaqasi va pensiyani qaytarish."
 }
